@@ -1,6 +1,5 @@
 # Paper selection: Michael Coblenz (UC San Diego)
 
-Checked 2026-12-01. Sources: OpenAlex author A5044646652 (18 works from 2023 on), his publications page, the Zenodo API, the papers' own text, and LICENSE files where they exist. The pre-screen file `tracker/eligibility/michael-coblenz-ucsd.json` does not exist, so nothing here rests on a pre-screen. The records available to this stage name no paper that the professor named or offered. The three workbook papers are candidates 2, 3 and 5.
 
 Rules for this package: CPU-only Apple laptop (ARM), free tools, no Docker, no new participants, and a released artifact whose computational part can be rerun and extended. Feasibility gate fields: authorship, access, artifact, data, compute fit, scale. Substance scores: scientific value /30, centrality /25, headroom /20, scale invariance /15, application and fit /10.
 
