@@ -1,0 +1,190 @@
+{
+ "pairs": [
+  {
+   "name": "light primary text on page",
+   "fg": "#1b1c1a",
+   "bg": "#f7f7f5",
+   "kind": "text"
+  },
+  {
+   "name": "light primary text on card",
+   "fg": "#1b1c1a",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light primary text on selected row",
+   "fg": "#1b1c1a",
+   "bg": "#f1eed6",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on page",
+   "fg": "#4f514c",
+   "bg": "#f7f7f5",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on card",
+   "fg": "#4f514c",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on card",
+   "fg": "#686a64",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on page",
+   "fg": "#686a64",
+   "bg": "#f7f7f5",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on page",
+   "fg": "#5f5806",
+   "bg": "#f7f7f5",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on card",
+   "fg": "#5f5806",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on selected row",
+   "fg": "#5f5806",
+   "bg": "#f1eed6",
+   "kind": "text"
+  },
+  {
+   "name": "light white on primary button",
+   "fg": "#ffffff",
+   "bg": "#1b1c1a",
+   "kind": "text"
+  },
+  {
+   "name": "light accent mark on card",
+   "fg": "#8e830b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light accent mark on page",
+   "fg": "#8e830b",
+   "bg": "#f7f7f5",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on page",
+   "fg": "#8e830b",
+   "bg": "#f7f7f5",
+   "kind": "ui"
+  },
+  {
+   "name": "light rule line on card",
+   "fg": "#7f817b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on card",
+   "fg": "#7f817b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark primary text on page",
+   "fg": "#ecece8",
+   "bg": "#141514",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary text on card",
+   "fg": "#ecece8",
+   "bg": "#1b1c1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary text on selected row",
+   "fg": "#ecece8",
+   "bg": "#2a2916",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on page",
+   "fg": "#a9aaa4",
+   "bg": "#141514",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on card",
+   "fg": "#a9aaa4",
+   "bg": "#1b1c1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on card",
+   "fg": "#8e8f89",
+   "bg": "#1b1c1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on page",
+   "fg": "#8e8f89",
+   "bg": "#141514",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on page",
+   "fg": "#d6c84a",
+   "bg": "#141514",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on card",
+   "fg": "#d6c84a",
+   "bg": "#1b1c1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on selected row",
+   "fg": "#d6c84a",
+   "bg": "#2a2916",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary button text",
+   "fg": "#141514",
+   "bg": "#ecece8",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent mark on card",
+   "fg": "#cbbb2e",
+   "bg": "#1b1c1b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on page",
+   "fg": "#cbbb2e",
+   "bg": "#141514",
+   "kind": "ui"
+  },
+  {
+   "name": "dark rule line on card",
+   "fg": "#7c7e78",
+   "bg": "#1b1c1b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on card",
+   "fg": "#7c7e78",
+   "bg": "#1b1c1b",
+   "kind": "ui"
+  }
+ ]
+}

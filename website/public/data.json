@@ -1,0 +1,704 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "run": "results/extension/run-20261201T105606/extension.json",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "With the paper's coding, the released data reproduce the Fig. 21 counts exactly (N = 1,916,905 test-by-mutation pairs) and the coverage-adjusted PBT odds ratio of 51.91, which the paper reads as a PBT being 52 times as likely as a unit test to catch a mutation.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "21",
+    "1,916,905",
+    "51.91",
+    "52"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/fig21",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/paper_coding_matches_fig21",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+    "results/public/extension-validation.json#/checks/72",
+    "results/public/extension-validation.json#/checks/77",
+    "BASELINE_FIDELITY.md#Reported"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/fig21",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/paper_coding_matches_fig21",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+    "results/public/extension-validation.json, check \"control: coverage-adjusted logistic, all 40 projects, paper coding\"",
+    "results/public/extension-validation.json, check \"whole data: paper_coding_matches_fig21 flag agrees with the recomputed cells\"",
+    "BASELINE_FIDELITY.md#Reported"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Fig. 21 cells: PBT 892 caught and 7,103 not caught; unit tests 4,671 caught and 1,904,239 not caught.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "21",
+    "892",
+    "7,103",
+    "4,671",
+    "1,904,239"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/paper",
+    "results/public/extension-validation.json#/checks/77"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/paper",
+    "results/public/extension-validation.json, check \"whole data: paper_coding_matches_fig21 flag agrees with the recomputed cells\""
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "N equals the 1,936,570 released rows minus 19,665 PBT rows whose unit value is empty; those rows are 71% of the 27,660 PBT rows, and none of them is a kill.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "1,936,570",
+    "19,665",
+    "71%",
+    "27,660"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/rows",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/n_reported",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/data_quality/unit_codes",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/rows",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/n_reported",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/data_quality/unit_codes",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "On 32 projects held out before any outcome was counted, the paper-style pooled odds ratio is 47.7.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "32",
+    "47.7"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_paper_pooled/point",
+    "results/exposure-ledger.md",
+    "results/public/extension-validation.json#/recomputed/or_paper_pooled"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_paper_pooled/point",
+    "results/exposure-ledger.md",
+    "results/public/extension-validation.json#/recomputed/or_paper_pooled"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "With all 19,531 PBT rows kept and each PBT compared with unit tests on the same mutation, the odds ratio is 1.06 (95% project-cluster interval 0.31 to 6.81).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "19,531",
+    "1.06",
+    "95%",
+    "0.31",
+    "6.81"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_full_mh",
+    "results/extension/run-20261201T105606/extension.json#/primary/cells_full",
+    "results/public/extension-validation.json#/recomputed/or_full_mh"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_full_mh",
+    "results/extension/run-20261201T105606/extension.json#/primary/cells_full",
+    "results/public/extension-validation.json#/recomputed/or_full_mh"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The ratio of the two, R_total, is 45.0 (95% project-cluster interval 6.37 to 121.4, 2,000 bootstrap draws), from 779 informative mutations of 2,946 in 25 of the 32 projects.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "45.0",
+    "95%",
+    "6.37",
+    "121.4",
+    "2,000",
+    "779",
+    "2,946",
+    "25",
+    "32"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_total",
+    "results/extension/run-20261201T105606/extension.json#/primary/informative_strata",
+    "results/extension/run-20261201T105606/extension.json#/primary/contributing_projects",
+    "results/extension/run-20261201T105606/extension.json#/primary/mutations",
+    "results/public/extension-validation.json#/recomputed/r_total_ci"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_total",
+    "results/extension/run-20261201T105606/extension.json#/primary/informative_strata",
+    "results/extension/run-20261201T105606/extension.json#/primary/contributing_projects",
+    "results/extension/run-20261201T105606/extension.json#/primary/mutations",
+    "results/public/extension-validation.json#/recomputed/r_total_ci"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Keeping the 12,952 PBT rows with an empty unit value accounts for a factor of 3.21 (2.07 to 4.90), and comparing within mutations for a factor of 14.0 (2.27 to 34.7).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "12,952",
+    "3.21",
+    "2.07",
+    "4.90",
+    "14.0",
+    "2.27",
+    "34.7"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/data_quality/unit_codes",
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_coding",
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_strat",
+    "results/public/extension-validation.json#/recomputed"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/data_quality/unit_codes",
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_coding",
+    "results/extension/run-20261201T105606/extension.json#/primary/ratios/log_r_strat",
+    "results/public/extension-validation.json#/recomputed"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Within mutations the direction is not resolved: the interval 0.31 to 6.81 contains 1, and its upper bound is below 25.96, half of the paper's 51.91.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.31",
+    "6.81",
+    "1",
+    "25.96",
+    "51.91"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/primary/ordering_within_mutation",
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_full_mh/cluster_ci",
+    "PROTOCOL.md#Analysis plan"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/primary/ordering_within_mutation",
+    "results/extension/run-20261201T105606/extension.json#/primary/odds_ratios/or_full_mh/cluster_ci",
+    "PROTOCOL.md#Analysis plan"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "On all 40 projects the within-mutation odds ratio is 1.05 under both codings, so the coding of the empty rows changes the pooled odds ratio (51.20 with them dropped, 13.59 with them kept) and not the within-mutation one.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "40",
+    "1.05",
+    "51.20",
+    "13.59"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/full",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/paper"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/full",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/codings/paper"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The paper's coverage-adjusted model on the same 32 projects gives a PBT odds ratio of 44.2 with the empty rows dropped and 10.4 with them kept.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "32",
+    "44.2",
+    "10.4"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/logistic_with_coverage_paper_coding",
+    "results/extension/run-20261201T105606/extension.json#/secondary/logistic_with_coverage_full_coding",
+    "results/public/extension-validation.json#/checks/70",
+    "results/public/extension-validation.json#/checks/71"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/logistic_with_coverage_paper_coding",
+    "results/extension/run-20261201T105606/extension.json#/secondary/logistic_with_coverage_full_coding",
+    "results/public/extension-validation.json, check \"control: coverage-adjusted logistic, evaluation cohort, paper coding\"",
+    "results/public/extension-validation.json, check \"control: coverage-adjusted logistic, evaluation cohort, full coding\""
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Fitted on all 40 projects with the paper's coding, the coverage model's coefficients (-4.316, 3.950, -0.0195) give the printed equation (-2.34, 1.97, -0.02) when the PBT indicator is coded -1/+1.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "40",
+    "-4.316",
+    "4.316",
+    "3.950",
+    "-0.0195",
+    "0.0195",
+    "-2.34",
+    "2.34",
+    "1.97",
+    "-0.02",
+    "0.02",
+    "-1/+1",
+    "1"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/logistic_with_coverage_paper_coding/coef",
+    "results/public/extension-validation.json#/checks/72",
+    "BASELINE_FIDELITY.md#Reported"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/logistic_with_coverage_paper_coding/coef",
+    "results/public/extension-validation.json, check \"control: coverage-adjusted logistic, all 40 projects, paper coding\"",
+    "BASELINE_FIDELITY.md#Reported"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "With the empty rows kept, the pooled category odds ratios on all 40 projects equal Table 4 to 2 decimals in 12 of 12 categories, while Fig. 21 matches the coding that drops them.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "40",
+    "4",
+    "2",
+    "12",
+    "21"
+   ],
+   "evidence": [
+    "results/public/extension-validation.json#/checks/69",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/categories",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/paper_coding_matches_fig21"
+   ],
+   "evidence_view": [
+    "results/public/extension-validation.json, check \"whole data: full-coding pooled category ORs equal the Table 4 values carried in the output to 2 decimals\"",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/categories",
+    "results/extension/run-20261201T105606/extension.json#/secondary/all_40_projects/paper_coding_matches_fig21"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Across the 32 projects, those with more unit-test rows per mutation have lower per-row unit kill rates (Spearman rho -0.907) and smaller PBT shares of rows (rho -0.613).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "32",
+    "-0.907",
+    "0.907",
+    "-0.613",
+    "0.613"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/mechanism",
+    "results/public/extension-validation.json#/checks/59",
+    "results/public/extension-validation.json#/checks/60"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/mechanism",
+    "results/public/extension-validation.json, check \"secondary: Spearman suite size vs unit kill rate\"",
+    "results/public/extension-validation.json, check \"secondary: Spearman suite size vs PBT row share\""
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Leaving out any one project moves log R_total by at most 0.626, and 17 of 25 projects have a positive per-project log odds ratio (sign test p 0.108).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.626",
+    "17",
+    "25",
+    "0.108"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/leave_one_project_out",
+    "results/extension/run-20261201T105606/extension.json#/secondary/per_project_signs_full",
+    "results/public/extension-validation.json#/checks/64",
+    "results/public/extension-validation.json#/checks/66"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/leave_one_project_out",
+    "results/extension/run-20261201T105606/extension.json#/secondary/per_project_signs_full",
+    "results/public/extension-validation.json, check \"secondary: sign test\"",
+    "results/public/extension-validation.json, check \"secondary: largest leave-one-out change and its project\""
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Per-project detection counts match Table 2 in 92 of 96 cells on the 32 held-out projects.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "2",
+    "92",
+    "96",
+    "32"
+   ],
+   "evidence": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/table2_evaluation",
+    "results/public/extension-validation.json#/checks/81"
+   ],
+   "evidence_view": [
+    "results/extension/run-20261201T105606/extension.json#/secondary/table2_evaluation",
+    "results/public/extension-validation.json, check \"table 2: cells, exact and within-1 tallies against the paper values carried in the output\""
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "On the 8-project development slice they match in 22 of 24 cells; hyperlink's PBT column gives 47 mutations against 43 in Table 2.",
+   "label": "clean rerun",
+   "display_values": [
+    "8",
+    "22",
+    "24",
+    "47",
+    "43",
+    "2"
+   ],
+   "evidence": [
+    "results/baseline/run-20261201T104252/baseline.json",
+    "BASELINE_FIDELITY.md#Verdict",
+    "results/public/rerun.json#/tally/baseline"
+   ],
+   "evidence_view": [
+    "results/baseline/run-20261201T104252/baseline.json",
+    "BASELINE_FIDELITY.md#Verdict",
+    "results/public/rerun.json#/tally/baseline"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "A separately written validator, which imports none of the analysis code, recomputed the primary endpoint and the counts from the released CSV, passed 85 of 85 checks and rejected 22 of 22 planted corruptions.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "85",
+    "22"
+   ],
+   "evidence": [
+    "results/public/extension-validation.json#/passed",
+    "results/public/extension-validation.json#/checks",
+    "results/public/extension-validation.json#/corruption_tests"
+   ],
+   "evidence_view": [
+    "results/public/extension-validation.json#/passed",
+    "results/public/extension-validation.json#/checks",
+    "results/public/extension-validation.json#/corruption_tests"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "A clean rerun from the lockfile reproduced all 1,662 extension fields and 443 baseline fields bit for bit.",
+   "label": "clean rerun",
+   "display_values": [
+    "1,662",
+    "443"
+   ],
+   "evidence": [
+    "results/public/rerun.json#/tally",
+    "results/public/rerun.json#/matched"
+   ],
+   "evidence_view": [
+    "results/public/rerun.json#/tally",
+    "results/public/rerun.json#/matched"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "No mutation testing was rerun, and the script that built the released CSV is not in the artifact, so the meaning of an empty unit value is inferred from the data.",
+   "label": "released-output replay",
+   "display_values": [],
+   "evidence": [
+    "PROTOCOL.md#Validation scope",
+    "SOURCES.md"
+   ],
+   "evidence_view": [
+    "PROTOCOL.md#Validation scope",
+    "SOURCES.md"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "The data cover 40 Python projects that use Hypothesis; the paper sampled 100 mutations per project, and the released data hold 100 for 35 of the 40 projects and 3 to 96 for the other 5.",
+   "label": "released-output replay",
+   "display_values": [
+    "40",
+    "100",
+    "35",
+    "3",
+    "96",
+    "5"
+   ],
+   "evidence": [
+    "GAP.md#Demonstrated",
+    "results/extension/run-20261201T105606/extension.json#/secondary/table2_evaluation/projects",
+    "results/baseline/run-20261201T104252/baseline.json#/projects",
+    "AMENDMENT-1.md"
+   ],
+   "evidence_view": [
+    "GAP.md#Demonstrated",
+    "results/extension/run-20261201T105606/extension.json#/secondary/table2_evaluation/projects",
+    "results/baseline/run-20261201T104252/baseline.json#/projects",
+    "AMENDMENT-1.md"
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "A fresh mutation-testing run on one small project, which would check the coding of the empty rows against real test outcomes, is unrun.",
+   "label": "unrun",
+   "display_values": [],
+   "evidence": [
+    "PROTOCOL.md#Unrun"
+   ],
+   "evidence_view": [
+    "PROTOCOL.md#Unrun"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "all40-paper-coverage",
+   "cohort": "All 40 projects",
+   "coding": "empty rows dropped (paper coding)",
+   "comparison": "coverage-adjusted logistic model",
+   "value": "51.91",
+   "claim": "C1",
+   "at": "/secondary/all_40_projects/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+   "decimals": 2
+  },
+  {
+   "id": "all40-paper-pooled",
+   "cohort": "All 40 projects",
+   "coding": "empty rows dropped (paper coding)",
+   "comparison": "pooled over all mutations",
+   "value": "51.20",
+   "claim": "C9",
+   "at": "/secondary/all_40_projects/codings/paper/pooled_or",
+   "decimals": 2
+  },
+  {
+   "id": "all40-full-pooled",
+   "cohort": "All 40 projects",
+   "coding": "empty rows kept",
+   "comparison": "pooled over all mutations",
+   "value": "13.59",
+   "claim": "C9",
+   "at": "/secondary/all_40_projects/codings/full/pooled_or",
+   "decimals": 2
+  },
+  {
+   "id": "all40-within",
+   "cohort": "All 40 projects",
+   "coding": "either coding",
+   "comparison": "within each mutation",
+   "value": "1.05",
+   "claim": "C9",
+   "at": "/secondary/all_40_projects/codings/full/mh_or_by_mutation",
+   "decimals": 2,
+   "same_at": "/secondary/all_40_projects/codings/paper/mh_or_by_mutation"
+  },
+  {
+   "id": "held32-paper-pooled",
+   "cohort": "32 held-out projects",
+   "coding": "empty rows dropped (paper coding)",
+   "comparison": "pooled over all mutations",
+   "value": "47.7",
+   "claim": "C4",
+   "at": "/primary/odds_ratios/or_paper_pooled/point",
+   "decimals": 1
+  },
+  {
+   "id": "held32-paper-coverage",
+   "cohort": "32 held-out projects",
+   "coding": "empty rows dropped (paper coding)",
+   "comparison": "coverage-adjusted logistic model",
+   "value": "44.2",
+   "claim": "C10",
+   "at": "/secondary/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+   "decimals": 1
+  },
+  {
+   "id": "held32-full-coverage",
+   "cohort": "32 held-out projects",
+   "coding": "empty rows kept",
+   "comparison": "coverage-adjusted logistic model",
+   "value": "10.4",
+   "claim": "C10",
+   "at": "/secondary/logistic_with_coverage_full_coding/pbt_or_0_1_coding",
+   "decimals": 1
+  },
+  {
+   "id": "held32-full-within",
+   "cohort": "32 held-out projects",
+   "coding": "empty rows kept",
+   "comparison": "within each mutation",
+   "value": "1.06",
+   "claim": "C5",
+   "at": "/primary/odds_ratios/or_full_mh/point",
+   "decimals": 2,
+   "ci": [
+    "0.31",
+    "6.81"
+   ],
+   "ci_at": "/primary/odds_ratios/or_full_mh/cluster_ci",
+   "ci_decimals": [
+    2,
+    2
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "pair": [
+    "held32-paper-pooled",
+    "held32-full-within"
+   ],
+   "claims": [
+    "C6",
+    "C7"
+   ]
+  },
+  {
+   "pair": [
+    "all40-paper-pooled",
+    "all40-full-pooled"
+   ],
+   "claims": [
+    "C9"
+   ]
+  },
+  {
+   "pair": [
+    "all40-paper-pooled",
+    "all40-within"
+   ],
+   "claims": [
+    "C9"
+   ]
+  },
+  {
+   "pair": [
+    "all40-full-pooled",
+    "all40-within"
+   ],
+   "claims": [
+    "C9"
+   ]
+  },
+  {
+   "pair": [
+    "held32-paper-coverage",
+    "held32-full-coverage"
+   ],
+   "claims": [
+    "C10"
+   ]
+  },
+  {
+   "pair": [
+    "all40-paper-coverage",
+    "held32-full-within"
+   ],
+   "claims": [
+    "C8"
+   ]
+  }
+ ],
+ "descent": {
+  "from": "held32-paper-pooled",
+  "to": "held32-full-within",
+  "legs": [
+   {
+    "name": "Keep the 12,952 PBT rows with an empty unit value",
+    "value": "3.21",
+    "ci": [
+     "2.07",
+     "4.90"
+    ],
+    "claim": "C7",
+    "at": "/primary/ratios/log_r_coding/ratio",
+    "ci_at": "/primary/ratios/log_r_coding/ratio_ci",
+    "decimals": 2,
+    "ci_decimals": [
+     2,
+     2
+    ]
+   },
+   {
+    "name": "Compare each PBT with unit tests on the same mutation",
+    "value": "14.0",
+    "ci": [
+     "2.27",
+     "34.7"
+    ],
+    "claim": "C7",
+    "at": "/primary/ratios/log_r_strat/ratio",
+    "ci_at": "/primary/ratios/log_r_strat/ratio_ci",
+    "decimals": 1,
+    "ci_decimals": [
+     2,
+     1
+    ]
+   }
+  ],
+  "total": {
+   "name": "R_total",
+   "value": "45.0",
+   "ci": [
+    "6.37",
+    "121.4"
+   ],
+   "claim": "C6",
+   "at": "/primary/ratios/log_r_total/ratio",
+   "ci_at": "/primary/ratios/log_r_total/ratio_ci",
+   "decimals": 1,
+   "ci_decimals": [
+    2,
+    1
+   ]
+  }
+ },
+ "references": [
+  {
+   "name": "Paper, coverage-adjusted, all 40 projects",
+   "value": "51.91",
+   "claim": "C8",
+   "at": "/secondary/all_40_projects/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+   "factor": 1,
+   "decimals": 2
+  },
+  {
+   "name": "Half of the paper's value",
+   "value": "25.96",
+   "claim": "C8",
+   "at": "/secondary/all_40_projects/logistic_with_coverage_paper_coding/pbt_or_0_1_coding",
+   "factor": 0.5,
+   "decimals": 2
+  }
+ ],
+ "fig21": {
+  "claim": "C2",
+  "rows": [
+   {
+    "name": "Property-based tests",
+    "caught": "892",
+    "not_caught": "7,103",
+    "caught_at": "/secondary/all_40_projects/fig21/pbt_caught",
+    "not_caught_at": "/secondary/all_40_projects/fig21/pbt_not_caught"
+   },
+   {
+    "name": "Unit tests",
+    "caught": "4,671",
+    "not_caught": "1,904,239",
+    "caught_at": "/secondary/all_40_projects/fig21/unit_caught",
+    "not_caught_at": "/secondary/all_40_projects/fig21/unit_not_caught"
+   }
+  ]
+ },
+ "data_sha256": "671a9346c6ba9fca8c72ead1ad88246272824280cc3e01b4b289ce8607177ef1"
+}

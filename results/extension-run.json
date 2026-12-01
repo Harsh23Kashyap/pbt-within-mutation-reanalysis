@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 29.611,
+ "finished": "2026-12-01T10:56:35+0530",
+ "run_dir": "results/extension/run-20261201T105606",
+ "outputs": [
+  "results/extension/run-20261201T105606/extension.json",
+  "results/extension/run-20261201T105606/receipt-extension.json.gz",
+  "results/extension/run-20261201T105606/stderr.txt",
+  "results/extension/run-20261201T105606/stdout.txt"
+ ],
+ "failure_kept": false
+}

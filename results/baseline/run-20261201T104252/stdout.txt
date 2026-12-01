@@ -1,0 +1,1 @@
+{"stage": "baseline (development slice, before the seal)", "rows_read": 364685}

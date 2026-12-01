@@ -1,0 +1,26 @@
+{
+ "written_by": "scripts/public_records.py",
+ "rule": "absolute paths only: the package folder becomes a package-relative path and the folder that holds projects/ and cache/ becomes ../..; every other key and value is unchanged",
+ "records": [
+  {
+   "source": "results/extension-validation.json",
+   "source_sha256": "2d0f867e7aa50893f405f80b85582759d7fac0bf628c9e518017901dba273d82",
+   "copy": "results/public/extension-validation.json",
+   "copy_sha256": "64ae844a02354171fe1996c2553ece47b39f87ca306a9b73a66c60c2363c107b",
+   "changed": [
+    "/inputs (keys)"
+   ]
+  },
+  {
+   "source": "results/rerun.json",
+   "source_sha256": "a025b52eab92e87bc5c57cdf397993a8bcf96e63e567dd27964b8d152d54ede1",
+   "copy": "results/public/rerun.json",
+   "copy_sha256": "761154eecea02ce89f1bb99303c12412d34cad594fa82fd5c5a3333beeaacb8c",
+   "changed": [
+    "/commands/0",
+    "/commands/1",
+    "/commands/2"
+   ]
+  }
+ ]
+}

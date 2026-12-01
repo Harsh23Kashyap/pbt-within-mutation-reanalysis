@@ -1,0 +1,3 @@
+# Numbers that are structure, not findings. Each line is one token the claims scan may see in the built pages.
+# Version of the Creative Commons licence named in the sources section (CC BY 4.0).
+4.0

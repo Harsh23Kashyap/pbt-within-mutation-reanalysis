@@ -1,0 +1,222 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "study007-bench"
+  ],
+  "steps": [
+    {
+      "name": "first screen shows the Fig. 21 recount",
+      "actions": [],
+      "expect": [
+        {
+          "visible": "#fig21"
+        },
+        {
+          "text": [
+            "#fig21",
+            "1,904,239"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "select the within-mutation setting on all 40 projects",
+      "actions": [
+        {
+          "click": "label[for=case-all40-within]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#sel-heading",
+            "All 40 projects, within each mutation"
+          ]
+        },
+        {
+          "text": [
+            "#sel-value",
+            "^1\\.05$"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "compare with the pooled setting, empty rows kept",
+      "actions": [
+        {
+          "select": [
+            "#compare",
+            "all40-full-pooled"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#relation",
+            "13\\.59"
+          ]
+        },
+        {
+          "text": [
+            "#cmp-heading",
+            "empty rows kept"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "a pair no claim relates says so",
+      "actions": [
+        {
+          "select": [
+            "#compare",
+            "held32-paper-coverage"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#relation",
+            "No claim relates"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "keyboard selects a setting",
+      "actions": [
+        {
+          "focus": "#case-all40-within"
+        },
+        {
+          "press": "ArrowDown"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#sel-heading",
+            "32 held-out projects, pooled over all mutations"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "play the descent",
+      "actions": [
+        {
+          "click": "#play"
+        },
+        {
+          "wait": 300
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#playstate",
+            "Playing|Showing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pause the descent",
+      "actions": [
+        {
+          "click": "#pause"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#playstate",
+            "Paused"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open the reproduction",
+      "actions": [
+        {
+          "click": "#d-repro summary"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#d-repro .disc-body"
+        },
+        {
+          "text": [
+            "#d-repro .disc-body",
+            "1,936,570"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open the evidence table",
+      "actions": [
+        {
+          "click": "#d-evidence summary"
+        }
+      ],
+      "expect": [
+        {
+          "count": [
+            ".claims-table tbody tr",
+            21
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      },
+      {
+        "text": [
+          "#playstate",
+          "whole descent"
+        ]
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "Paused"
+        ]
+      }
+    ]
+  },
+  "export": {
+    "before": [
+      {
+        "click": "label[for=case-held32-full-within]"
+      },
+      {
+        "select": [
+          "#compare",
+          "held32-paper-pooled"
+        ]
+      }
+    ],
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_export.py {file}"
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "minTabStops": 8
+}

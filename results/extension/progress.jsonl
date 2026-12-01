@@ -1,0 +1,2 @@
+{"event": "start", "run": "run-20261201T105606", "stage": "extension", "time": "2026-12-01T10:56:06+0530"}
+{"event": "end", "run": "run-20261201T105606", "stage": "extension", "returncode": 0, "timed_out": false, "seconds": 29.611}

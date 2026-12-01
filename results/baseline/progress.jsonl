@@ -1,0 +1,4 @@
+{"event": "start", "run": "run-20261201T103906", "stage": "baseline", "time": "2026-12-01T10:39:06+0530"}
+{"event": "end", "run": "run-20261201T103906", "stage": "baseline", "returncode": 1, "timed_out": false, "seconds": 1.034}
+{"event": "start", "run": "run-20261201T104252", "stage": "baseline", "time": "2026-12-01T10:42:52+0530"}
+{"event": "end", "run": "run-20261201T104252", "stage": "baseline", "returncode": 0, "timed_out": false, "seconds": 3.095}

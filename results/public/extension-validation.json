@@ -1,0 +1,723 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "scope": "released-output replay: recomputes the sealed extension output from the released CSV and loc.txt; does not rerun mutation testing",
+ "started": "2026-12-01T11:13:18+05:30",
+ "seconds": 9.3,
+ "environment": {
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "csv_parser": "Python csv module"
+ },
+ "inputs": {
+  "../../cache/coblenz-pbt-artifact/unzipped/results_w_cov_test.csv": "44605add2f4bdad480d175e4055ca50cd551a2566cb04d4a14a5acd7a4bf9cd9",
+  "../../cache/coblenz-pbt-artifact/python-pbt-eval/mutation-testing/data/loc.txt": "057676cd2ed48cbb1e6ee8f060355d8288b6c8b1fd9b75ea40e13c50197b6ee4",
+  "results/extension/run-20261201T105606/extension.json": "7f8ba6bce73e5eadba77887fc20371b685c26bed356bdf2feb05d1ff6931b925",
+  "results/extension/run-20261201T105606/receipt-extension.json.gz": "53290b46dac61712e9a3c3e04e1d6ecc06daa9fa5dce72a69d97c90d4fa75374",
+  "results/extension-run.json": "a83a213921c0bd57d7bd0f3c6844177ac5b65f91e40b10afbfc33df9ffed712a",
+  "results/extension-run-supplement.json": "e790885e6817e2fc2a8a521925560203549c47f9aee0bd3e3c28b80b142c4d1a",
+  "results/freeze.json": "c970a8fb8be0cbadbeb0f38fd39e4024fc1fbd495edd6ceebd43c11931f90a81",
+  "PROTOCOL.md": "ff8e4f311f70ae1ed58f96eebded6f641083389d64eb9ba1ce54725dcbbf777b"
+ },
+ "tolerances": {
+  "counts and labels": "exact",
+  "point estimates": "relative 1e-09",
+  "bootstrap bounds": "relative 1e-12 when the registered draws are reproduced",
+  "logistic fits": "relative 1e-06",
+  "Spearman p-values": "relative 1e-7"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash: CSV SHA-256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "44605add2f4bdad480d175e4055ca50cd551a2566cb04d4a14a5acd7a4bf9cd9"
+  },
+  {
+   "name": "hash: loc.txt SHA-256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "057676cd2ed48cbb1e6ee8f060355d8288b6c8b1fd9b75ea40e13c50197b6ee4"
+  },
+  {
+   "name": "hash: CSV byte count and data-row count equal PROTOCOL.md",
+   "ok": true,
+   "detail": "109716483 bytes, 1936570 rows"
+  },
+  {
+   "name": "hash: receipt input digests equal the recomputed input digests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run: receipt command is the extension CLI on the pinned inputs, exit 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hash: run outputs equal the SHA-256 values in extension-run-supplement.json",
+   "ok": true,
+   "detail": "4 files"
+  },
+  {
+   "name": "hash: extension-run.json equals the digest recorded in the supplement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hash: sealed files equal results/freeze.json",
+   "ok": true,
+   "detail": "15 files"
+  },
+  {
+   "name": "split: loc.txt has 40 distinct names with no surrounding spaces",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split: first 8 names by SHA-256 equal the development slice in PROTOCOL.md, in order",
+   "ok": true,
+   "detail": "recomputed ['dataclasses-json', 'buku', 'hyperlink', 'attrs', 'elm-ops-tooling', 'datacube-core', 'dc_stat_think', 'Harmonbot']"
+  },
+  {
+   "name": "split: every CSV mutation id is <index>_<loc.txt name>",
+   "ok": true,
+   "detail": "0 bad ids"
+  },
+  {
+   "name": "split: every loc.txt project has rows in the CSV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: CSV header as expected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: every data row has 17 fields, or 16 with the unit field absent",
+   "ok": true,
+   "detail": "rows by field count {16: 19665, 17: 1916905}"
+  },
+  {
+   "name": "split: evaluation_cohort equals the 32 loc.txt names after the first 8 by SHA-256, in that order",
+   "ok": true,
+   "detail": "reported 32 names"
+  },
+  {
+   "name": "split: cohort and development slice are disjoint and cover loc.txt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: rows_read",
+   "ok": true,
+   "detail": "recomputed 1571885, reported 1571885"
+  },
+  {
+   "name": "count: unit codes on the evaluation cohort",
+   "ok": true,
+   "detail": "recomputed {'1': 1552354, '': 12952, '0': 6579}, other codes 0"
+  },
+  {
+   "name": "count: killed? values outside True and False",
+   "ok": true,
+   "detail": "0 rows"
+  },
+  {
+   "name": "count: category values outside 0 and 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: coverage missing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: projects in primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: primary.mutations",
+   "ok": true,
+   "detail": "recomputed 2946, reported 2946"
+  },
+  {
+   "name": "count: primary.informative_strata",
+   "ok": true,
+   "detail": "recomputed 779, reported 779"
+  },
+  {
+   "name": "count: primary.contributing_projects",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "count: primary.floors_ok",
+   "ok": true,
+   "detail": "recomputed True, reported True"
+  },
+  {
+   "name": "count: primary.cells_full",
+   "ok": true,
+   "detail": "recomputed [716.0, 18815.0, 3962.0, 1548392.0], reported [716.0, 18815.0, 3962.0, 1548392.0]"
+  },
+  {
+   "name": "count: primary.cells_paper",
+   "ok": true,
+   "detail": "recomputed [716.0, 5863.0, 3962.0, 1548392.0], reported [716.0, 5863.0, 3962.0, 1548392.0]"
+  },
+  {
+   "name": "point: or_paper_pooled",
+   "ok": true,
+   "detail": "recomputed 47.726498787776045"
+  },
+  {
+   "name": "point: or_full_pooled",
+   "ok": true,
+   "detail": "recomputed 14.87220103070587"
+  },
+  {
+   "name": "point: or_full_mh",
+   "ok": true,
+   "detail": "recomputed 1.0604022682528553"
+  },
+  {
+   "name": "point: log_r_total",
+   "ok": true,
+   "detail": "recomputed 3.806838439302166, reported 3.806838439302166"
+  },
+  {
+   "name": "identity: log_r_total.ratio equals exp(point)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_total.ratio_ci equals exp(ci)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_total interval is ordered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "point: log_r_coding",
+   "ok": true,
+   "detail": "recomputed 1.1659930060633226, reported 1.1659930060633226"
+  },
+  {
+   "name": "identity: log_r_coding.ratio equals exp(point)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_coding.ratio_ci equals exp(ci)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_coding interval is ordered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "point: log_r_strat",
+   "ok": true,
+   "detail": "recomputed 2.6408454332388436, reported 2.6408454332388436"
+  },
+  {
+   "name": "identity: log_r_strat.ratio equals exp(point)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_strat.ratio_ci equals exp(ci)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log_r_strat interval is ordered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: log R_total = log R_coding + log R_strat",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bootstrap: all three log-ratio intervals reproduced from the registered seed",
+   "ok": true,
+   "detail": "reading 'multinomial, alphabetical order', relative tolerance 1e-12"
+  },
+  {
+   "name": "bootstrap: log_r_total.degenerate_fraction",
+   "ok": true,
+   "detail": "zero-denominator draws 0"
+  },
+  {
+   "name": "bootstrap: log_r_coding.degenerate_fraction",
+   "ok": true,
+   "detail": "zero-denominator draws 0"
+  },
+  {
+   "name": "bootstrap: log_r_strat.degenerate_fraction",
+   "ok": true,
+   "detail": "zero-denominator draws 0"
+  },
+  {
+   "name": "bootstrap: or_paper_pooled.cluster_ci",
+   "ok": true,
+   "detail": "matching form ['exp_of_log_percentiles']"
+  },
+  {
+   "name": "bootstrap: or_full_pooled.cluster_ci",
+   "ok": true,
+   "detail": "matching form ['exp_of_log_percentiles']"
+  },
+  {
+   "name": "bootstrap: or_full_mh.cluster_ci",
+   "ok": true,
+   "detail": "matching form ['exp_of_log_percentiles']"
+  },
+  {
+   "name": "bootstrap: n and seed as registered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "classification: log_r_total",
+   "ok": true,
+   "detail": "recomputed 'inflation supported', reported 'inflation supported'"
+  },
+  {
+   "name": "classification: log_r_coding",
+   "ok": true,
+   "detail": "recomputed 'inflation supported', reported 'inflation supported'"
+  },
+  {
+   "name": "classification: log_r_strat",
+   "ok": true,
+   "detail": "recomputed 'inflation supported', reported 'inflation supported'"
+  },
+  {
+   "name": "classification: primary outcome equals the log R_total classification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "classification: within-mutation ordering",
+   "ok": true,
+   "detail": "recomputed 'not resolved'"
+  },
+  {
+   "name": "point: Woolf interval of OR_paper (rows independent)",
+   "ok": true,
+   "detail": "matching z ['woolf_ci_zexact']"
+  },
+  {
+   "name": "secondary: Mantel-Haenszel OR stratified by project",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: Spearman suite size vs unit kill rate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: Spearman suite size vs PBT row share",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: dilution pattern flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: Haldane project set equals the projects contributing to the Mantel-Haenszel sums",
+   "ok": true,
+   "detail": "reported 25, recomputed 25"
+  },
+  {
+   "name": "secondary: Haldane log odds ratios",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: sign test",
+   "ok": true,
+   "detail": "{\"projects\": 25, \"positive\": 17, \"p\": 0.10775214433670044}"
+  },
+  {
+   "name": "secondary: leave-one-project-out deltas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary: largest leave-one-out change and its project",
+   "ok": true,
+   "detail": "recomputed anonlink -0.6258996812124531"
+  },
+  {
+   "name": "secondary: 12 category odds ratios and counts, evaluation cohort",
+   "ok": true,
+   "detail": "12 categories x 7 values"
+  },
+  {
+   "name": "whole data: 12 category odds ratios and counts, all 40 projects",
+   "ok": true,
+   "detail": "12 categories x 7 values"
+  },
+  {
+   "name": "whole data: full-coding pooled category ORs equal the Table 4 values carried in the output to 2 decimals",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "control: coverage-adjusted logistic, evaluation cohort, paper coding",
+   "ok": true,
+   "detail": "recomputed n 1558933, coef [-2.483548, 3.788686, -0.039326], OR 44.198277, LR 5424.204250"
+  },
+  {
+   "name": "control: coverage-adjusted logistic, evaluation cohort, full coding",
+   "ok": true,
+   "detail": "recomputed n 1571885, coef [-3.13355, 2.341452, -0.031728], OR 10.396323, LR 3412.881853"
+  },
+  {
+   "name": "control: coverage-adjusted logistic, all 40 projects, paper coding",
+   "ok": true,
+   "detail": "recomputed n 1916905, coef [-4.316258, 3.949548, -0.019509], OR 51.911905, LR 5479.834615"
+  },
+  {
+   "name": "whole data: rows",
+   "ok": true,
+   "detail": "recomputed 1936570"
+  },
+  {
+   "name": "whole data: unit codes and data quality",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "whole data: full coding cells, pooled OR, MH OR, likelihood-ratio chi-squared",
+   "ok": true,
+   "detail": "recomputed rows 1936570, cells [892.0, 26768.0, 4671.0, 1904239.0], G 2840.443939"
+  },
+  {
+   "name": "whole data: paper coding cells, pooled OR, MH OR, likelihood-ratio chi-squared",
+   "ok": true,
+   "detail": "recomputed rows 1916905, cells [892.0, 7103.0, 4671.0, 1904239.0], G 5015.334208"
+  },
+  {
+   "name": "whole data: paper_coding_matches_fig21 flag agrees with the recomputed cells",
+   "ok": true,
+   "detail": "recomputed paper cells [892.0, 7103.0, 4671.0, 1904239.0] against Fig. 21 values [892, 7103, 4671, 1904239]"
+  },
+  {
+   "name": "whole data: Fig. 21 cells sum to n_reported and n_reported equals the paper-coding rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per project: 32 projects x 19 recomputable fields",
+   "ok": true,
+   "detail": "all equal"
+  },
+  {
+   "name": "table 2: 'ours' detection and function counts for the 32 evaluation projects",
+   "ok": true,
+   "detail": "all equal"
+  },
+  {
+   "name": "table 2: cells, exact and within-1 tallies against the paper values carried in the output",
+   "ok": true,
+   "detail": "recomputed 96, 92, 93"
+  },
+  {
+   "name": "data: run stdout reports the recomputed evaluation rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per project: flag_unit_mismatch_rows equals PBT rows with no category flag (inferred definition)",
+   "ok": true,
+   "detail": "32 of 32 projects; unit rows with a category flag: 0"
+  },
+  {
+   "name": "status: rounded primary numbers in LOCAL_STATUS.json agree with the recomputation",
+   "ok": true,
+   "detail": "8 of 8"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the two bounds of the log R_total interval",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "identity: log_r_total.ratio_ci equals exp(ci)",
+    "identity: log_r_total interval is ordered",
+    "bootstrap: log_r_total.ci within 4 Monte Carlo SD (no reading reproduced the draws)"
+   ]
+  },
+  {
+   "name": "reorder: swap the first two evaluation-cohort names",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "split: evaluation_cohort equals the 32 loc.txt names after the first 8 by SHA-256, in that order"
+   ]
+  },
+  {
+   "name": "reorder: swap the leave-one-out deltas of anonlink and BIGSI",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "secondary: leave-one-project-out deltas"
+   ]
+  },
+  {
+   "name": "reorder: swap detection counts between two per-project rows",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "per project: 32 projects x 19 recomputable fields"
+   ]
+  },
+  {
+   "name": "score change: log R_total point times 1 + 1e-6",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "point: log_r_total",
+    "identity: log_r_total.ratio equals exp(point)",
+    "identity: log R_total = log R_coding + log R_strat"
+   ]
+  },
+  {
+   "name": "score change: OR_MH upper bound times 1.001",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "bootstrap: or_full_mh.cluster_ci"
+   ]
+  },
+  {
+   "name": "score change: paper-coding PBT survivors plus 1",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "count: primary.cells_paper"
+   ]
+  },
+  {
+   "name": "score change: exception pooled OR times 1.0001",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "secondary: 12 category odds ratios and counts, evaluation cohort"
+   ]
+  },
+  {
+   "name": "membership change: one evaluation project replaced by a development-slice project",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "split: evaluation_cohort equals the 32 loc.txt names after the first 8 by SHA-256, in that order",
+    "split: cohort and development slice are disjoint and cover loc.txt"
+   ]
+  },
+  {
+   "name": "membership change: h2 dropped from the per-project Haldane list",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "secondary: Haldane project set equals the projects contributing to the Mantel-Haenszel sums",
+    "secondary: Haldane log odds ratios"
+   ]
+  },
+  {
+   "name": "membership change: first project dropped from the Table 2 list",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "table 2: 'ours' detection and function counts for the 32 evaluation projects",
+    "table 2: cells, exact and within-1 tallies against the paper values carried in the output"
+   ]
+  },
+  {
+   "name": "label flip: primary outcome to inconclusive",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "classification: log_r_total"
+   ]
+  },
+  {
+   "name": "label flip: paper_coding_matches_fig21 to false",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "whole data: paper_coding_matches_fig21 flag agrees with the recomputed cells"
+   ]
+  },
+  {
+   "name": "label flip: within-mutation ordering to PBT higher",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "classification: within-mutation ordering"
+   ]
+  },
+  {
+   "name": "label flip: floors_ok to false",
+   "level": "output",
+   "rejected": true,
+   "failed_checks": [
+    "count: primary.floors_ok"
+   ]
+  },
+  {
+   "name": "label flip: one paper-coded PBT row in the evaluation cohort from not killed to killed",
+   "level": "input rows",
+   "rejected": true,
+   "failed_checks": [
+    "count: primary.cells_full",
+    "count: primary.cells_paper",
+    "point: or_paper_pooled",
+    "point: or_full_pooled",
+    "point: or_full_mh",
+    "point: log_r_total"
+   ]
+  },
+  {
+   "name": "label flip: one empty unit code in the evaluation cohort to 0",
+   "level": "input rows",
+   "rejected": true,
+   "failed_checks": [
+    "count: unit codes on the evaluation cohort",
+    "count: primary.cells_paper",
+    "point: or_paper_pooled",
+    "point: log_r_total",
+    "point: log_r_coding",
+    "point: Woolf interval of OR_paper (rows independent)"
+   ]
+  },
+  {
+   "name": "label flip: one killed unit-test row in the evaluation cohort to not killed",
+   "level": "input rows",
+   "rejected": true,
+   "failed_checks": [
+    "count: primary.informative_strata",
+    "count: primary.cells_full",
+    "count: primary.cells_paper",
+    "point: or_paper_pooled",
+    "point: or_full_pooled",
+    "point: or_full_mh"
+   ]
+  },
+  {
+   "name": "membership change: one mutation of corrscope moved to a development-slice project",
+   "level": "input rows",
+   "rejected": true,
+   "failed_checks": [
+    "count: rows_read",
+    "count: unit codes on the evaluation cohort",
+    "count: primary.mutations",
+    "count: primary.informative_strata",
+    "count: primary.cells_full",
+    "count: primary.cells_paper"
+   ]
+  },
+  {
+   "name": "label flip: category flags cleared on one evaluation-cohort row",
+   "level": "input rows",
+   "rejected": true,
+   "failed_checks": [
+    "secondary: 12 category odds ratios and counts, evaluation cohort",
+    "whole data: 12 category odds ratios and counts, all 40 projects"
+   ]
+  },
+  {
+   "name": "reorder: two data lines of the CSV swapped",
+   "level": "input file",
+   "rejected": true,
+   "failed_checks": [
+    "hash: CSV SHA-256 equals PROTOCOL.md"
+   ]
+  },
+  {
+   "name": "membership change: one project name in loc.txt altered",
+   "level": "input file",
+   "rejected": true,
+   "failed_checks": [
+    "hash: loc.txt SHA-256 equals PROTOCOL.md"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 3.806838439302166,
+  "r_total": 45.00791842553429,
+  "log_r_coding": 1.1659930060633226,
+  "log_r_strat": 2.6408454332388436,
+  "or_paper_pooled": 47.726498787776045,
+  "or_full_pooled": 14.87220103070587,
+  "or_full_mh": 1.0604022682528553,
+  "bootstrap_reading": "reading 'multinomial, alphabetical order', relative tolerance 1e-12",
+  "log_r_total_ci": [
+   1.8517262645627501,
+   4.798802765084017
+  ],
+  "r_total_ci": [
+   6.370807735221483,
+   121.36502805426382
+  ],
+  "classification": "recomputed 'inflation supported', reported 'inflation supported'",
+  "rows_read": 1571885,
+  "mutations": 2946,
+  "informative_strata": 779,
+  "contributing_projects": 25,
+  "cells_full": [
+   716.0,
+   18815.0,
+   3962.0,
+   1548392.0
+  ],
+  "cells_paper": [
+   716.0,
+   5863.0,
+   3962.0,
+   1548392.0
+  ],
+  "all_40_rows": 1936570,
+  "all_40_paper_cells": [
+   892.0,
+   7103.0,
+   4671.0,
+   1904239.0
+  ],
+  "all_40_paper_lr_chi2": 5015.334207958147,
+  "all_40_logistic_paper": {
+   "n": 1916905,
+   "coef": [
+    -4.316258024463246,
+    3.9495481420906584,
+    -0.01950928397440334
+   ],
+   "pbt_or_0_1_coding": 51.91190472972064,
+   "lr_chi2_df2": 5479.834615399639,
+   "converged": true
+  }
+ },
+ "not_checked": [
+  "flag_unit_mismatch_rows: the definition is not in PROTOCOL.md; the check above uses one inferred from the output. Projects matched (of 32) by each tried definition: {\"flag_set_on_unit_row_or_unset_on_pbt_row\": 32, \"flag_set_on_unit_row\": 24, \"flag_unset_on_pbt_row\": 32, \"name_pattern_disagrees_with_code\": 8}",
+  "paper-side values (Table 2, Table 4, Fig. 21 cells) are taken from the output file; this validator does not re-read them from the paper PDF",
+  "whether the released CSV matches the raw mutmut outputs (the build script is not in the artifact)"
+ ]
+}

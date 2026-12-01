@@ -1,0 +1,6 @@
+{"event": "start", "step": "build environment", "time": "2026-12-01T11:15:25+0530"}
+{"event": "end", "step": "build environment", "returncode": 0, "seconds": 9.776}
+{"event": "start", "step": "baseline", "time": "2026-12-01T11:15:34+0530"}
+{"event": "end", "step": "baseline", "returncode": 0, "seconds": 29.468}
+{"event": "start", "step": "extension", "time": "2026-12-01T11:16:04+0530"}
+{"event": "end", "step": "extension", "returncode": 0, "seconds": 38.534}

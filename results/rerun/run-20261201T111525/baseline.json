@@ -1,0 +1,688 @@
+{
+ "stage": "baseline (development slice, before the seal)",
+ "dev_slice": [
+  "dataclasses-json",
+  "buku",
+  "hyperlink",
+  "attrs",
+  "elm-ops-tooling",
+  "datacube-core",
+  "dc_stat_think",
+  "Harmonbot"
+ ],
+ "evaluation_cohort_size": 32,
+ "rows_read": 364685,
+ "seconds_to_load": 1.7069838047027588,
+ "table2": {
+  "projects": [
+   {
+    "project": "Harmonbot",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 1,
+     "paper": 1
+    },
+    "pbt_found": {
+     "ours": 1,
+     "paper": 1
+    },
+    "total_found": {
+     "ours": 2,
+     "paper": 2
+    },
+    "test_functions": {
+     "ours_unit": 70,
+     "ours_pbt": 41,
+     "paper_total_tests": 107,
+     "ours_pbt_percent": 36.93693693693694,
+     "paper_pbt_percent": 37.0
+    },
+    "rows_per_mutation": {
+     "unit": 62.08,
+     "pbt": 39.99
+    },
+    "flag_unit_mismatch_rows": 98,
+    "coverage_values": [
+     44,
+     45
+    ]
+   },
+   {
+    "project": "attrs",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 45,
+     "paper": 45
+    },
+    "pbt_found": {
+     "ours": 9,
+     "paper": 9
+    },
+    "total_found": {
+     "ours": 47,
+     "paper": 47
+    },
+    "test_functions": {
+     "ours_unit": 1380,
+     "ours_pbt": 38,
+     "paper_total_tests": 1330,
+     "ours_pbt_percent": 2.6798307475317347,
+     "paper_pbt_percent": 2.0
+    },
+    "rows_per_mutation": {
+     "unit": 1218.34,
+     "pbt": 22.14
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     99
+    ]
+   },
+   {
+    "project": "buku",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 20,
+     "paper": 20
+    },
+    "pbt_found": {
+     "ours": 0,
+     "paper": 0
+    },
+    "total_found": {
+     "ours": 20,
+     "paper": 20
+    },
+    "test_functions": {
+     "ours_unit": 1188,
+     "ours_pbt": 0,
+     "paper_total_tests": 1169,
+     "ours_pbt_percent": 0.0,
+     "paper_pbt_percent": 0.09
+    },
+    "rows_per_mutation": {
+     "unit": 1134.3,
+     "pbt": 0.0
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     68
+    ]
+   },
+   {
+    "project": "dataclasses-json",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 47,
+     "paper": 47
+    },
+    "pbt_found": {
+     "ours": 0,
+     "paper": 0
+    },
+    "total_found": {
+     "ours": 47,
+     "paper": 47
+    },
+    "test_functions": {
+     "ours_unit": 398,
+     "ours_pbt": 0,
+     "paper_total_tests": 328,
+     "ours_pbt_percent": 0.0,
+     "paper_pbt_percent": 0.3
+    },
+    "rows_per_mutation": {
+     "unit": 198.91,
+     "pbt": 0.0
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     91
+    ]
+   },
+   {
+    "project": "datacube-core",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 0,
+     "paper": 0
+    },
+    "pbt_found": {
+     "ours": 0,
+     "paper": 0
+    },
+    "total_found": {
+     "ours": 0,
+     "paper": 0
+    },
+    "test_functions": {
+     "ours_unit": 937,
+     "ours_pbt": 3,
+     "paper_total_tests": 941,
+     "ours_pbt_percent": 0.3191489361702128,
+     "paper_pbt_percent": 0.43
+    },
+    "rows_per_mutation": {
+     "unit": 937.0,
+     "pbt": 3.0
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     58
+    ]
+   },
+   {
+    "project": "dc_stat_think",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 22,
+     "paper": 22
+    },
+    "pbt_found": {
+     "ours": 32,
+     "paper": 32
+    },
+    "total_found": {
+     "ours": 41,
+     "paper": 41
+    },
+    "test_functions": {
+     "ours_unit": 20,
+     "ours_pbt": 30,
+     "paper_total_tests": 26,
+     "ours_pbt_percent": 60.0,
+     "paper_pbt_percent": 61.5
+    },
+    "rows_per_mutation": {
+     "unit": 1.06,
+     "pbt": 11.0
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     57
+    ]
+   },
+   {
+    "project": "elm-ops-tooling",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 27,
+     "paper": 27
+    },
+    "pbt_found": {
+     "ours": 13,
+     "paper": 13
+    },
+    "total_found": {
+     "ours": 34,
+     "paper": 34
+    },
+    "test_functions": {
+     "ours_unit": 7,
+     "ours_pbt": 2,
+     "paper_total_tests": 6,
+     "ours_pbt_percent": 22.22222222222222,
+     "paper_pbt_percent": 17.0
+    },
+    "rows_per_mutation": {
+     "unit": 0.36,
+     "pbt": 0.84
+    },
+    "flag_unit_mismatch_rows": 0,
+    "coverage_values": [
+     86
+    ]
+   },
+   {
+    "project": "hyperlink",
+    "mutations": 100,
+    "unit_found": {
+     "ours": 51,
+     "paper": 51
+    },
+    "pbt_found": {
+     "ours": 47,
+     "paper": 43
+    },
+    "total_found": {
+     "ours": 69,
+     "paper": 68
+    },
+    "test_functions": {
+     "ours_unit": 182,
+     "ours_pbt": 12,
+     "paper_total_tests": 115,
+     "ours_pbt_percent": 6.185567010309279,
+     "paper_pbt_percent": 7.0
+    },
+    "rows_per_mutation": {
+     "unit": 13.51,
+     "pbt": 4.32
+    },
+    "flag_unit_mismatch_rows": 71,
+    "coverage_values": [
+     94,
+     95
+    ]
+   }
+  ],
+  "cells": 24,
+  "exact": 22,
+  "within_1": 23
+ },
+ "table2_within_tolerance": false,
+ "arithmetic_check": {
+  "n_from_fig21": 1916905,
+  "n_reported": 1916905,
+  "lr_chi2_from_fig21": 5015.334207958145,
+  "lr_chi2_reported": 5015.334,
+  "lr_chi2_relative_difference": 4.1464465863723056e-08,
+  "unit_or_from_fig21": 0.019532839074395777,
+  "unit_or_reported": 0.019,
+  "unit_or_rounds_to_reported": false,
+  "pbt_or_from_fig21": 51.19583467570926,
+  "coverage_equation_or_if_p_coded_0_1": 7.170676488346613,
+  "coverage_equation_or_if_p_coded_minus1_plus1": 51.418601300526916,
+  "pbt_or_with_coverage_reported": 51.91
+ },
+ "data_quality": {
+  "unit_codes": {
+   "1": 356556,
+   "": 6713,
+   "0": 1416
+  },
+  "category_values_outside_0_1": {
+   "roundtrip": 0,
+   "partial_roundtrip": 0,
+   "commutative": 0,
+   "const_eq": 0,
+   "const_inclusion": 0,
+   "inclusion": 0,
+   "typecheck": 0,
+   "const_bounds": 0,
+   "gen_val_bounds": 0,
+   "exception": 0,
+   "const_neq": 0,
+   "gen_val_neq": 0
+  },
+  "coverage_missing": 0
+ },
+ "dev_endpoint": {
+  "label": "development slice",
+  "projects": 8,
+  "mutations": 800,
+  "informative_strata": 129,
+  "contributing_projects": 5,
+  "floors_ok": false,
+  "cells_full": {
+   "pbt_killed": 176.0,
+   "pbt_not_killed": 7953.0,
+   "unit_killed": 709.0,
+   "unit_not_killed": 355847.0
+  },
+  "cells_paper": {
+   "pbt_killed": 176.0,
+   "pbt_not_killed": 1240.0,
+   "unit_killed": 709.0,
+   "unit_not_killed": 355847.0
+  },
+  "paper_pooled_or_woolf_ci_rows_independent": [
+   59.84726988478059,
+   84.79529766166888
+  ],
+  "odds_ratios": {
+   "or_paper_pooled": {
+    "point": 71.23739933572956,
+    "cluster_ci": [
+     21.66898793582722,
+     554.5600212652843
+    ]
+   },
+   "or_full_pooled": {
+    "point": 11.10705082060916,
+    "cluster_ci": [
+     1.8816967878330588,
+     53.551761826201734
+    ]
+   },
+   "or_full_mh": {
+    "point": 1.0056222019888819,
+    "cluster_ci": [
+     0.2877719035460824,
+     13.795293418748177
+    ]
+   }
+  },
+  "ratios": {
+   "log_r_total": {
+    "point": 4.260411495680047,
+    "ratio": 70.83912745247562,
+    "ci": [
+     1.4415245053175687,
+     7.397445006087126
+    ],
+    "ratio_ci": [
+     4.227135197401083,
+     1631.809835039059
+    ],
+    "degenerate_fraction": 0.0005,
+    "outcome": "inconclusive: floor not met"
+   },
+   "log_r_coding": {
+    "point": 1.8584378363580525,
+    "ratio": 6.413709677419353,
+    "ci": [
+     0.9960465409945609,
+     3.569232342736501
+    ],
+    "ratio_ci": [
+     2.7075564278704602,
+     35.489339043166446
+    ],
+    "degenerate_fraction": 0.0005,
+    "outcome": "inconclusive: floor not met"
+   },
+   "log_r_strat": {
+    "point": 2.401973659321994,
+    "ratio": 11.04495385905567,
+    "ci": [
+     -0.3655695314222558,
+     4.7322132804690815
+    ],
+    "ratio_ci": [
+     0.6938013966376179,
+     113.54659490429012
+    ],
+    "degenerate_fraction": 0.0005,
+    "outcome": "inconclusive: floor not met"
+   }
+  },
+  "outcome": "inconclusive: floor not met",
+  "ordering_within_mutation": "not resolved",
+  "bootstrap": {
+   "n": 2000,
+   "seed": 20261201
+  }
+ },
+ "discriminating_power": {
+  "resolution_half_width_required": 0.4700036292457355,
+  "all_cohort_projects": {
+   "size": 32,
+   "log_r_total": {
+    "interval": [
+     3.1839776955583448,
+     5.459329396045812
+    ],
+    "half_width": 1.1376758502437334,
+    "degenerate_fraction": 0.0
+   },
+   "log_r_coding": {
+    "interval": [
+     1.3372262665525414,
+     2.580569204951698
+    ],
+    "half_width": 0.6216714691995783,
+    "degenerate_fraction": 0.0
+   },
+   "log_r_strat": {
+    "interval": [
+     1.421710917031576,
+     3.296970114490134
+    ],
+    "half_width": 0.9376295987292791,
+    "degenerate_fraction": 0.0
+   },
+   "log_or_paper_pooled_interval": [
+    3.708577368788963,
+    4.952363925257301
+   ],
+   "log_or_full_mh_interval": [
+    -0.6679237502008052,
+    0.9676107658680985
+   ],
+   "shows_paper_ordering": true,
+   "resolves_primary": false
+  },
+  "informative_cohort_projects": {
+   "size": 24,
+   "log_r_total": {
+    "interval": [
+     2.963402470072886,
+     5.738230938213996
+    ],
+    "half_width": 1.387414234070555,
+    "degenerate_fraction": 0.0
+   },
+   "log_r_coding": {
+    "interval": [
+     1.2352897871658977,
+     2.735780212515361
+    ],
+    "half_width": 0.7502452126747317,
+    "degenerate_fraction": 0.0
+   },
+   "log_r_strat": {
+    "interval": [
+     1.2101664303269954,
+     3.471092837223871
+    ],
+    "half_width": 1.1304632034484379,
+    "degenerate_fraction": 0.0
+   },
+   "log_or_paper_pooled_interval": [
+    3.6269461313928417,
+    5.131567999097014
+   ],
+   "log_or_full_mh_interval": [
+    -0.9269427988783715,
+    1.2065122212645403
+   ],
+   "shows_paper_ordering": true,
+   "resolves_primary": false
+  }
+ },
+ "projects": [
+  {
+   "project": "Harmonbot",
+   "mutations": 100,
+   "unit_found": 1,
+   "pbt_found": 1,
+   "total_found": 2,
+   "unit_rows": 6208,
+   "pbt_rows": 3999,
+   "unit_kill_rows": 4,
+   "pbt_kill_rows": 1,
+   "unit_functions": 70,
+   "pbt_functions": 41,
+   "unit_rows_per_mutation": 62.08,
+   "pbt_rows_per_mutation": 39.99,
+   "unit_kill_rate": 0.0006443298969072165,
+   "pbt_kill_rate": 0.00025006251562890725,
+   "pbt_row_share": 0.39178994807485057,
+   "flag_unit_mismatch_rows": 98,
+   "pbt_rows_code_0": 79,
+   "pbt_rows_code_empty": 3920,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    44,
+    45
+   ]
+  },
+  {
+   "project": "attrs",
+   "mutations": 100,
+   "unit_found": 45,
+   "pbt_found": 9,
+   "total_found": 47,
+   "unit_rows": 121834,
+   "pbt_rows": 2214,
+   "unit_kill_rows": 109,
+   "pbt_kill_rows": 38,
+   "unit_functions": 1380,
+   "pbt_functions": 38,
+   "unit_rows_per_mutation": 1218.34,
+   "pbt_rows_per_mutation": 22.14,
+   "unit_kill_rate": 0.0008946599471411921,
+   "pbt_kill_rate": 0.017163504968383016,
+   "pbt_row_share": 0.017847929833612795,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 889,
+   "pbt_rows_code_empty": 1325,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    99
+   ]
+  },
+  {
+   "project": "buku",
+   "mutations": 100,
+   "unit_found": 20,
+   "pbt_found": 0,
+   "total_found": 20,
+   "unit_rows": 113430,
+   "pbt_rows": 0,
+   "unit_kill_rows": 38,
+   "pbt_kill_rows": 0,
+   "unit_functions": 1188,
+   "pbt_functions": 0,
+   "unit_rows_per_mutation": 1134.3,
+   "pbt_rows_per_mutation": 0.0,
+   "unit_kill_rate": 0.00033500837520938025,
+   "pbt_kill_rate": "nan",
+   "pbt_row_share": 0.0,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 0,
+   "pbt_rows_code_empty": 0,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    68
+   ]
+  },
+  {
+   "project": "dataclasses-json",
+   "mutations": 100,
+   "unit_found": 47,
+   "pbt_found": 0,
+   "total_found": 47,
+   "unit_rows": 19891,
+   "pbt_rows": 0,
+   "unit_kill_rows": 167,
+   "pbt_kill_rows": 0,
+   "unit_functions": 398,
+   "pbt_functions": 0,
+   "unit_rows_per_mutation": 198.91,
+   "pbt_rows_per_mutation": 0.0,
+   "unit_kill_rate": 0.00839575687496858,
+   "pbt_kill_rate": "nan",
+   "pbt_row_share": 0.0,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 0,
+   "pbt_rows_code_empty": 0,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    91
+   ]
+  },
+  {
+   "project": "datacube-core",
+   "mutations": 100,
+   "unit_found": 0,
+   "pbt_found": 0,
+   "total_found": 0,
+   "unit_rows": 93700,
+   "pbt_rows": 300,
+   "unit_kill_rows": 0,
+   "pbt_kill_rows": 0,
+   "unit_functions": 937,
+   "pbt_functions": 3,
+   "unit_rows_per_mutation": 937.0,
+   "pbt_rows_per_mutation": 3.0,
+   "unit_kill_rate": 0.0,
+   "pbt_kill_rate": 0.0,
+   "pbt_row_share": 0.0031914893617021275,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 0,
+   "pbt_rows_code_empty": 300,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    58
+   ]
+  },
+  {
+   "project": "dc_stat_think",
+   "mutations": 100,
+   "unit_found": 22,
+   "pbt_found": 32,
+   "total_found": 41,
+   "unit_rows": 106,
+   "pbt_rows": 1100,
+   "unit_kill_rows": 39,
+   "pbt_kill_rows": 66,
+   "unit_functions": 20,
+   "pbt_functions": 30,
+   "unit_rows_per_mutation": 1.06,
+   "pbt_rows_per_mutation": 11.0,
+   "unit_kill_rate": 0.36792452830188677,
+   "pbt_kill_rate": 0.06,
+   "pbt_row_share": 0.912106135986733,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 215,
+   "pbt_rows_code_empty": 885,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    57
+   ]
+  },
+  {
+   "project": "elm-ops-tooling",
+   "mutations": 100,
+   "unit_found": 27,
+   "pbt_found": 13,
+   "total_found": 34,
+   "unit_rows": 36,
+   "pbt_rows": 84,
+   "unit_kill_rows": 29,
+   "pbt_kill_rows": 15,
+   "unit_functions": 7,
+   "pbt_functions": 2,
+   "unit_rows_per_mutation": 0.36,
+   "pbt_rows_per_mutation": 0.84,
+   "unit_kill_rate": 0.8055555555555556,
+   "pbt_kill_rate": 0.17857142857142858,
+   "pbt_row_share": 0.7,
+   "flag_unit_mismatch_rows": 0,
+   "pbt_rows_code_0": 18,
+   "pbt_rows_code_empty": 66,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    86
+   ]
+  },
+  {
+   "project": "hyperlink",
+   "mutations": 100,
+   "unit_found": 51,
+   "pbt_found": 47,
+   "total_found": 69,
+   "unit_rows": 1351,
+   "pbt_rows": 432,
+   "unit_kill_rows": 323,
+   "pbt_kill_rows": 56,
+   "unit_functions": 182,
+   "pbt_functions": 12,
+   "unit_rows_per_mutation": 13.51,
+   "pbt_rows_per_mutation": 4.32,
+   "unit_kill_rate": 0.23908216136195412,
+   "pbt_kill_rate": 0.12962962962962962,
+   "pbt_row_share": 0.2422882781828379,
+   "flag_unit_mismatch_rows": 71,
+   "pbt_rows_code_0": 215,
+   "pbt_rows_code_empty": 217,
+   "kills_code_empty": 0,
+   "coverage_values": [
+    94,
+    95
+   ]
+  }
+ ]
+}

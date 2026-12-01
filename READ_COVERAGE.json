@@ -1,0 +1,193 @@
+{
+ "paper": {
+  "title": "An Empirical Evaluation of Property-Based Testing in Python",
+  "version": "DOI 10.1145/3764068, Proc. ACM Program. Lang. 9 OOPSLA2 Article 412 (October 2025); author-hosted camera-ready PDF created 2025-09-04",
+  "url": "https://cseweb.ucsd.edu/~mcoblenz/assets/pdf/OOPSLA_2025_PBT.pdf",
+  "pdf_sha256": "83709fdc1abf0a9ce82c4f80dcd45d117d4889bb978b542b6913b9722b482301"
+ },
+ "pages_total": 32,
+ "pages_read": 32,
+ "read_method": "every page read as a page image plus pdftotext text, 2026-12-01",
+ "figures_total": 27,
+ "figures_inspected": [
+  "Fig. 1",
+  "Fig. 2",
+  "Fig. 3",
+  "Fig. 4",
+  "Fig. 5",
+  "Fig. 6",
+  "Fig. 7",
+  "Fig. 8",
+  "Fig. 9",
+  "Fig. 10",
+  "Fig. 11",
+  "Fig. 12",
+  "Fig. 13",
+  "Fig. 14",
+  "Fig. 15",
+  "Fig. 16",
+  "Fig. 17",
+  "Fig. 18",
+  "Fig. 19",
+  "Fig. 20",
+  "Fig. 21",
+  "Fig. 22",
+  "Fig. 23",
+  "Fig. 24",
+  "Fig. 25",
+  "Fig. 26",
+  "Fig. 27"
+ ],
+ "tables_total": 7,
+ "tables_inspected": [
+  "Table 1",
+  "Table 2",
+  "Table 3",
+  "Table 4",
+  "Table 5",
+  "Table 6",
+  "Table 7"
+ ],
+ "code": {
+  "repo": "https://doi.org/10.5281/zenodo.16921991 (python-pbt-eval.zip)",
+  "commit": "Zenodo record 16921991, zip MD5 e6833778b549946f5f7c8347f07fc4b3; mutmut fork HEAD 8d48be9f5674fc786960ef43335ed67eef7ac024; Hypothesis fork HEAD 67bd0b83fb79dfd3bbf0a7958d8d966deced819c",
+  "license": "CC-BY-4.0 (artifact LICENSE.txt); BSD-3-Clause (mutmut fork LICENSE); MPL-2.0 (Hypothesis fork LICENSE.txt)",
+  "files_read": [
+   {
+    "path": "pbt-classification/hypothesis_analysis/ast_utils.py",
+    "lines": 257
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/dfa_utils.py",
+    "lines": 162
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/detector_utils.py",
+    "lines": 303
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/pbt_detectors.py",
+    "lines": 260
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/roundtrip_detectors.py",
+    "lines": 85
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/comm_detectors.py",
+    "lines": 96
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/const_detectors.py",
+    "lines": 96
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/bounds_check_detectors.py",
+    "lines": 76
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/get_files.py",
+    "lines": 320
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/collect_data.py",
+    "lines": 94
+   },
+   {
+    "path": "pbt-classification/hypothesis_analysis/analyze_new_corpus.py",
+    "lines": 34
+   },
+   {
+    "path": "pbt-classification/analysis/rq1.py",
+    "lines": 103
+   },
+   {
+    "path": "pbt-classification/analysis/figures.ipynb (16 code cells, outputs skipped)",
+    "lines": 139
+   },
+   {
+    "path": "mutation-testing/mutmut fork diff 5b3249d..8d48be9 (mutmut/__init__.py, mutmut/__main__.py, mutmut/cache.py)",
+    "lines": 593
+   },
+   {
+    "path": "mutation-testing/run_mutation_testing.sh",
+    "lines": 16
+   },
+   {
+    "path": "mutation-testing/mutmut_config.py",
+    "lines": 38
+   },
+   {
+    "path": "mutation-testing/repositories/download_repos.sh",
+    "lines": 46
+   },
+   {
+    "path": "mutation-testing/pyproject.toml",
+    "lines": 18
+   },
+   {
+    "path": "pbt-classification/pyproject.toml",
+    "lines": 35
+   },
+   {
+    "path": "README.md",
+    "lines": 52
+   },
+   {
+    "path": "mutation-testing/README.md",
+    "lines": 33
+   },
+   {
+    "path": "pbt-classification/README.md",
+    "lines": 17
+   }
+  ],
+  "lines_read_total": 2873
+ },
+ "excluded": [
+  {
+   "path": "mutation-testing/mutmut/mutmut/__init__.py, __main__.py, cache.py (lines unchanged from upstream)",
+   "reason": "Upstream mutmut 2.5.1 code (2,585 lines in the three files); only the fork's 593-line diff against base 5b3249d bears on the reproduced component"
+  },
+  {
+   "path": "mutation-testing/mutmut/tests/, mutation-testing/mutmut/docs/",
+   "reason": "Upstream mutmut tests and documentation"
+  },
+  {
+   "path": "mutation-testing/hypothesis/ (555 files)",
+   "reason": "Fork of the Hypothesis library; its purpose is known from five commit messages (500 inputs, first failing example index, timing). The fork diff is read only if the RQ3 sweep is rerun"
+  },
+  {
+   "path": "corpus-collection/ (cleanup_data.py 26 lines, hypothesis_imports.boa 44 lines, CSVs)",
+   "reason": "Builds the corpus through the Boa service; the corpus list is released, so this step is not rerun"
+  },
+  {
+   "path": "pbt-classification/corpus/add_commits.py, pbt-classification/corpus/new_corpus.sh",
+   "reason": "Collection scripts that need the GitHub CLI and a personal token; the collected lists are released"
+  },
+  {
+   "path": "mutation-testing/repositories/diffs/ (22 files), mutation-testing/requirements_for_repos.txt",
+   "reason": "Per-project patches and dependency pins; read for the one project chosen when a fresh mutation run is planned"
+  },
+  {
+   "path": "mutation-testing/data/*.csv, raw_data/ (40 raw output files, 37 sweep files)",
+   "reason": "Data, not code; only file headers were inspected and detection-file row counts taken"
+  },
+  {
+   "path": "pbt-classification/analysis/figures.ipynb outputs",
+   "reason": "Embedded output images; the code cells were read"
+  }
+ ],
+ "open_questions": [
+  "Which script built results_w_cov_test.csv (1,916,905 rows) from the raw failing-function lists? It is not in the artifact.",
+  "Why does original_detections.csv cover 290 repositories when the corpus has 426, and the test-set file 10 repositories when the test set has 50?",
+  "The corpus count 7,125 is assertions while the test-set count 93 is functions; which unit does Table 1 use for each column?",
+  "Table 2 PBT column sums to 471 (text: 467) and totals to 1,609 (text: 1,610); 34.2% equals 467/1,365, not 467/1,610. Which figures are correct?",
+  "Abstract says the top three categories are over 19 times more effective; the conclusion says over 14 times. Which is intended?",
+  "Does get_asserts miss with pytest.raises(...) and with self.assertRaises(...) blocks, and how many exception tests would a fixed detector find in the 40 tested projects?",
+  "Do the per-test odds ratios hold when mutations and projects are treated as clusters (per-project odds ratios or a mixed-effects model)?",
+  "How were unit-test kills attributed when the mutmut fork's marker regex only matches output printed by the Hypothesis fork?",
+  "How much does the RQ3 inputs-to-detection curve move across repeated seeds on one small project?",
+  "How long does a fresh 100-mutation mutmut run take on this laptop for the smallest tested projects (barva, datatyping, fuzzywuzzy)? Unmeasured."
+ ]
+}

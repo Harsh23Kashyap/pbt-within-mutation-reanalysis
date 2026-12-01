@@ -1,0 +1,21 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T10:48:05+0530",
+ "files": {
+  "PROTOCOL.md": "ff8e4f311f70ae1ed58f96eebded6f641083389d64eb9ba1ce54725dcbbf777b",
+  "environment/pyproject.toml": "3f38c9564306c4a8dd6715f91ffec087d98453557772a455349041ee404f124e",
+  "environment/uv.lock": "cfd7e9852967a44cc9f1216b22b0fe653c39d2a01654e73ec0c5117ae32f9032",
+  "scripts/run_baseline.py": "6c1ef3bbd45a9286c22723a9b336f1fd2eb424d7220cded1af8c13857dffdd9c",
+  "scripts/run_extension.py": "3113a548b196ff49371fe5fc64188a2e4785a2cc1e9a0bc5e93b1e9ff753bb9a",
+  "scripts/runner_common.py": "1b8a75103758481f2b9173a7cde71e7c25b4c9e34951b563856afd0a0750507c",
+  "src/pbt_strat/__init__.py": "c9c3f474986604451e5d95932905662fc9e2ce40624b20f27d9561c381a06c13",
+  "src/pbt_strat/cli.py": "edeea82bb54cc40a05d7d53e1b30684068ebd07f432a49ca0d9ab088661e6f4b",
+  "src/pbt_strat/data.py": "ae8395359c4fb1e03f7683b362c4eafa33f5cb95fc01e3d3e5133d6864f611e4",
+  "src/pbt_strat/estimators.py": "12f27876dbda256541cd68bef7711c75aaf3f530f62d0cfa33c4fb50b07b3882",
+  "src/pbt_strat/reported.py": "63b46b889a9c7e665b12f9761d50042ca2564d54aeefed24cfc4be793c2ebab6",
+  "tests/conftest.py": "2fbfdcbeb7329d6b5019f161925bd0a898be8012fea6f2c47251eaaebd48762c",
+  "tests/test_estimators.py": "76ae0e33fbf3f7044a75c53dc758b0593187989fb8e9b7e924df5684cb631996",
+  "tests/test_extension_smoke.py": "71cc4e18c16c0b3ca1c8fff9c3115d4ed1234e91ac29f94be052391a526e775b",
+  "tests/test_runners.py": "e8a71c50507228934895929371690462746ef465afeccd32b88241a5d5a6b3b3"
+ }
+}
