@@ -1,5 +1,9 @@
 # Property-based tests and unit tests, compared on the same mutation
 
+Website: https://harsh23kashyap.github.io/pbt-within-mutation-reanalysis/
+
+Repository: https://github.com/Harsh23Kashyap/pbt-within-mutation-reanalysis
+
 An independent reanalysis of the released data behind "An Empirical Evaluation of Property-Based Testing in Python" (Savitha Ravi and Michael Coblenz, OOPSLA 2025). The paper reports that a property-based test (PBT) catches mutations far more often than a unit test, with a per-test odds ratio of about 50. This package replays that comparison from the released per-mutation results, then measures how the number changes under a different setup: every PBT row counted, and each PBT compared only with the unit tests that ran against the same mutation.
 
 ## Question
@@ -40,7 +44,7 @@ Needs uv 0.11 or later, Python 3.13 (uv installs it), Node and npm for the site.
 3. Tests: `environment/.venv/bin/python -B -m pytest -q -p no:cacheprovider tests` (expected: 28 passed).
 4. Validator, without writing: `environment/.venv/bin/python -B validate/validate_extension.py --dry-run` (expected: a record with `"passed": true`).
 5. The runners (`scripts/run_extension.py`, `scripts/run_baseline.py`) and `validate/rerun_clean.py` check the seal through the project toolkit, which is not part of this repository (`PRT_TOOLKIT` points to it). They refuse to overwrite their first records.
-6. Site: `cd website && npm ci && npm run build && npm run check`, then `npm run preview` (binds 127.0.0.1). `python3 website/tools/check_export.py <exported file>` checks an export from the setting bench.
+6. Site: `cd website && npm ci && npx vite build && npm run preview` (binds 127.0.0.1) builds the checked-in public data for presentation. A fresh data projection with `npm run build` and `npm run check` also needs the local sealed validation results; those result files are not included in this public checkout. `python3 website/tools/check_export.py <exported file>` checks an export from the setting bench.
 
 ## Evidence labels
 

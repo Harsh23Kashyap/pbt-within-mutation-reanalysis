@@ -55,3 +55,13 @@ Layout fixes found by QA before the review: grid columns sized to their content 
 
 - The compare picker truncates long setting names in its closed state on desktop. The full name shows when the list opens and in the "Compared" heading below it.
 - No screen-reader session (VoiceOver or NVDA) and no usability test with people; the QA report lists both as unverified.
+
+## Follow-up, 2026-12-30
+
+- The lede now introduces the paper's mutation-testing comparison in two direct sentences. The held-out summary and application description were shortened without changing the research design, claim values or stated limits.
+- Root and site readmes now link to the live page and repository.
+- Replaced the outdated tablet screenshot with a capture from the current build. It no longer shows a credit that had already been removed from the website.
+- The case selector, comparison picker, replay, keyboard path, all seven disclosures, load recovery and export were exercised. 35 browser and responsive checks passed. Four axe-core states had zero WCAG 2.1 A/AA violations.
+- Lighthouse mobile scored 100 performance, 100 accessibility and 96 best practices. TBT was 63 ms in the final lab run. Desktop performance was 100. The review records the results without treating the lab score as field data.
+- SEO remains 54 because the site retains `noindex`. The package-level data builder could not run because validation result files are absent from the public checkout; the checked-in public data rendered in the direct Vite build.
+- VoiceOver remains untested.

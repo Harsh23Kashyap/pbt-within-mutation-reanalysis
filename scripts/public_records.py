@@ -2,7 +2,7 @@
 
 The originals hold absolute paths from the build laptop, so the public release withholds them. A copy changes those
 paths and nothing else: the package folder becomes a package-relative path, and the folder that holds projects/ and
-cache/ becomes ../.., the layout CODEX_INSTRUCTIONS.md uses. The script exits 1 if any other leaf would differ, if a
+cache/ becomes ../.., matching the package's relative path layout. The script exits 1 if any other leaf would differ, if a
 local path would remain, or if an existing copy differs from the one it would write. The originals are only read.
 
 Usage: python3 scripts/public_records.py

@@ -153,7 +153,7 @@ function render(d: Site): void {
     <header class="hero">
       <h1>How often does a property-based test catch a mutation, compared with a unit test?</h1>
       <div>
-        <p class="lede">Ravi and Coblenz asked how good property-based tests are at finding bugs. They ran mutation testing on the test suites of Python projects that use Hypothesis and counted how often a property-based test (PBT) and a unit test catch a mutation. We started from their released data and first asked whether they give back the numbers the paper prints.</p>
+        <p class="lede">Ravi and Coblenz used mutation testing to compare property-based and unit tests across Python projects using Hypothesis. We started with their released data and checked whether the counts printed in Fig. 21 could be reproduced.</p>
         <h2 class="setting-label">Reproduction, all 40 projects with the paper's coding</h2>
         <p>${t("C1")}</p>
         <p class="control">Control: the unit tests, counted in the same table. ${t("C2")}</p>
@@ -168,8 +168,8 @@ function render(d: Site): void {
     <section class="statements" aria-label="What this study did">
       <div class="stack-grid">
         <div><h2>Replicated, Table 2 counts on the 32 held-out projects</h2><p>${t("C15")}</p></div>
-        <div><h2>Extended and measured, 32 held-out projects</h2><p>We changed two parts of the paper's setup on projects held out before any of their outcomes was counted: the PBT rows with an empty <code>unit</code> value stay in, and each PBT is compared only with the unit tests that ran against the same mutation. The next section gives the result beside the paper's setup.</p></div>
-        <div><h2>What the application does</h2><p>The setting bench lists each odds ratio from the sealed run that a claim reports. Pick one, inspect its claim and the evidence behind it, set a second one beside it on the same rule, and export the pair with its provenance. A checker in this package accepts the export only if every value matches the claims and the results files.</p></div>
+        <div><h2>Extended and measured, 32 held-out projects</h2><p>We kept PBT rows with an empty <code>unit</code> value and compared each PBT only with unit tests run on the same mutation. The projects were held out before any outcome was counted.</p></div>
+        <div><h2>What the application does</h2><p>Use the setting bench to compare two ways of counting the same data. Each result links to its claim and evidence. The downloaded JSON records the pair; the package checker compares it with the saved results.</p></div>
       </div>
     </section>
 
