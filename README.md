@@ -40,7 +40,7 @@ This is a difference in setup. The paper's printed numbers reproduce with its ow
 Needs uv 0.11 or later, Python 3.13 (uv installs it), Node and npm for the site. No GPU, no Docker.
 
 1. Data: follow `environment/README.md` to download Zenodo record 16921991 and unzip `results_w_cov_test.csv`. The runners refuse inputs whose SHA-256 differs from the pinned values.
-2. Environment: `cd environment && uv sync --frozen --python 3.13`
+2. Environment (run from the repository root): `(cd environment && uv sync --frozen --python 3.13)`
 3. Tests: `environment/.venv/bin/python -B -m pytest -q -p no:cacheprovider tests` (expected: 28 passed).
 4. Validator, without writing: `environment/.venv/bin/python -B validate/validate_extension.py --dry-run` (expected: a record with `"passed": true`).
 5. The runners (`scripts/run_extension.py`, `scripts/run_baseline.py`) and `validate/rerun_clean.py` check the seal through the project toolkit, which is not part of this repository (`PRT_TOOLKIT` points to it). They refuse to overwrite their first records.
