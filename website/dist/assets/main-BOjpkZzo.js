@@ -45,11 +45,11 @@
     <header class="hero">
       <h1>How often does a property-based test catch a mutation, compared with a unit test?</h1>
       <div>
+        <div class="hero-actions"><a class="button primary" href="#bench">Compare the saved estimates</a></div>
         <p class="lede">Ravi and Coblenz used mutation testing to compare property-based and unit tests across Python projects using Hypothesis. We started with their released data and checked whether the counts printed in Fig. 21 could be reproduced.</p>
         <h2 class="setting-label">Reproduction, all 40 projects with the paper's coding</h2>
         <p>${i("C1")}</p>
         <p class="control">Control: the unit tests, counted in the same table. ${i("C2")}</p>
-        <div class="hero-actions"><a class="button primary" href="#bench">Compare settings</a></div>
       </div>
       ${U(e,`<div class="finding" aria-hidden="true">
           <div><span class="figure">${o.get("all40-paper-coverage").value}</span><span class="what">coverage-adjusted PBT odds ratio, as printed</span></div>
